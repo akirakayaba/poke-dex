@@ -1,0 +1,23 @@
+{
+    "colors": {
+      "normal": { "pokemon": "#A8A77A", "body": "#9D9C8F" },
+      "fire": { "pokemon": "#EE8130", "body": "#D49580" },
+      "water": { "pokemon": "#6390F0", "body": "#6B82CC" },
+      "electric": { "pokemon": "#F7D02C", "body": "#D5C97D" },
+      "grass": { "pokemon": "#7AC74C", "body": "#00e08a" },
+      "ice": { "pokemon": "#96D9D6", "body": "#9ABEBD" },
+      "fighting": { "pokemon": "#C22E28", "body": "#B9736B" },
+      "poison": { "pokemon": "#A33EA1", "body": "#AD678A" },
+      "ground": { "pokemon": "#E2BF65", "body": "#C8BD91" },
+      "flying": { "pokemon": "#A98FF3", "body": "#9B99CA" },
+      "psychic": { "pokemon": "#F95587", "body": "#D38D9A" },
+      "bug": { "pokemon": "#A6B91A", "body": "#A5BDA4" },
+      "rock": { "pokemon": "#B6A136", "body": "#B7AFA2" },
+      "ghost": { "pokemon": "#735797", "body": "#83778D" },
+      "dragon": { "pokemon": "#6F35FC", "body": "#9385B9" },
+      "dark": { "pokemon": "#705746", "body": "#927F72" },
+      "steel": { "pokemon": "#B7B7CE", "body": "#A7A7A7" },
+      "fairy": { "pokemon": "#D685AD", "body": "#C49B8F" }
+    }
+}
+  

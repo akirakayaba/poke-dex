@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Set character set and viewport for responsiveness -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- Link to external stylesheet -->
+    <link rel="stylesheet" href="Style.css" />
+</head>
+
+<body>
+    <!-- Main container for the content -->
+    <div class="container" id="container">
+        <!-- Navigation buttons: previous, search input, and next -->
+        <input class="prev" type="button" value="<" onclick="prev();" />
+        <input type="number" class="search" id="search" value="" placeholder="search" min="1" onchange="searchn();" />
+        <input class="next" type="button" value=">" onclick="next();" />
+
+        <!-- Information section for Pokemon details -->
+        <div class="info">
+            <div class="name" id="name"></div>
+            <div class="num" id="num"></div>
+            <div class="type" id="types">type</div>
+            <div class="type2" id="type2">type</div>
+        </div>
+
+        <!-- Image display section -->
+        <div class="image">
+            <img src="" id="images" />
+        </div>
+
+        <!-- Data section for various Pokemon details -->
+        <div class="Data">
+            <button class="data-heading" id="about" onclick="toggleDivider('divider1')">About
+                <div class="divider" id="divider1"></div>
+            </button>
+
+
+            <button class="data-heading" id="stats" onclick="toggleDivider('divider2')">Base Stats
+                <div class="divider" id="divider2"></div>
+
+            </button>
+
+            <button class="data-heading" id="evolutions" onclick="toggleDivider('divider3')">Evolutions
+                <div class="divider" id="divider3"></div>
+            </button>
+
+
+            <button class="data-heading" id="moves" onclick="toggleDivider('divider4')">Moves
+                <div class="divider" id="divider4"></div>
+            </button>
+
+            <!-- details section -->
+            <div class="details">
+
+                <div class="about-details" id="about-details">
+                    <div class="about-details-left">
+                        <li>Species</li>
+                        <li>Height</li>
+                        <li>Weight</li>
+                        <li>Abilities</li>
+                        <li>Base exp</li>
+                        <li>Capture rate</li>
+                        <li>Growth rate</li>
+                        <li>Habitat</li>
+                        <li>Gender rate</li>
+                        <li>Base happienes</li>
+                        <!-- <li>Location</li> -->
+                    </div>
+                    <div class="about-details-right">
+                        <li id="species"></li>
+                        <li id="height"></li>
+                        <li id="weight"></li>
+                        <li id="abilities"></li>
+                        <li id="base_exp"></li>
+                        <li id="capture_rate"></li>
+                        <li id="growth_rate"></li>
+                        <li id="habitat"></li>
+                        <li id="gender_rate"></li>
+                        <li id="base_happiness"></li>
+                        <!-- <li id="location"></li> -->
+                    </div>
+                </div>
+
+
+                <div class="stats-details" id="stats-details">
+                    <div class="stats-bars">
+                        <div class="stats-hp-bar" id="stats-hp-bar"></div>
+                        <div class="stats-attack-bar" id="stats-attack-bar"></div>
+                        <div class="stats-defense-bar" id="stats-defense-bar"></div>
+                        <div class="stats-spattack-bar" id="stats-spattack-bar"></div>
+                        <div class="stats-spdefense-bar" id="stats-spdefense-bar"></div>
+                        <div class="stats-speed-bar" id="stats-speed-bar"></div>
+                    </div>
+                    <div class="stats-details-left">
+                        <li>Hp</li>
+                        <li>Attack</li>
+                        <li>Defense</li>
+                        <li>Sp. Attack</li>
+                        <li>Sp. Defense</li>
+                        <li>Speed</li>
+                        <li>Total</li>
+                    </div>
+                    <div class="stats-details-right">
+                        <li id="hp"></li>
+                        <li id="attack"></li>
+                        <li id="defense"></li>
+                        <li id="special_attack"></li>
+                        <li id="special_defense"></li>
+                        <li id="speed"></li>
+                        <li id="total"></li>
+                    </div>
+
+                </div>
+
+
+                <div class="evolutions-details" id="evolutions-details">
+                    evolutions details
+                    evolutions details
+                </div>
+                <div class="moves-details" id="moves-details">
+                    moves details
+                    moves details
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Include the JavaScript file for functionality -->
+    <script src="utility.js"></script>
+    <script src="pokemon.js"></script>
+    <script src="Script.js"></script>
+</body>
+
+</html>
